@@ -23,9 +23,9 @@ concurrency:
 jobs:
   deck-tests:
     name: Deck tests
-    # Pinned (Nov 15, 2026): ubuntu-latest moved to 26.04, where Playwright 1.56.1
-    # cannot install Chromium ("Playwright does not support chromium on ubuntu26.04-x64").
-    runs-on: ubuntu-24.04
+    # Unpinned (Dec 2, 2026): Playwright 1.65.1 supports ubuntu26.04-x64, so the
+    # ubuntu-24.04 pin of Nov 15 (needed for Playwright 1.56.1) is no longer needed.
+    runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
@@ -34,7 +34,7 @@ jobs:
           node-version: 22
       - name: Install Playwright and its browser
         run: |
-          npm install -g playwright@1.56.1
+          npm install -g playwright@1.65.1
           playwright install --with-deps chromium
       - name: Run the deck tests
         run: NODE_PATH="$(npm root -g)" node standard-deck/tests/run.js
