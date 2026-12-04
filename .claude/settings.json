@@ -27,7 +27,7 @@
           {
             "type": "command",
             "timeout": 100,
-            "command": "R=/mnt/project-files; I=$(cat); case \"$I\" in *gh*api*) ;; *) exit 0;; esac; if [ -f \"$R/tools/hooks/dispatch.py\" ]; then printf '%s' \"$I\" | python3 \"$R/tools/hooks/dispatch.py\" gh-api-gate || exit 2; elif printf '%s' \"$I\" | grep -qE '/merge|auto_merge|/contents/|git/refs|/merges'; then echo 'Publish gate: this session cannot reach the Project Files folder, so a gh api call that may merge or write is refused. Use a cloud session in the project, or ask the Architect.' >&2; exit 2; fi; exit 0"
+            "command": "R=/mnt/project-files; I=$(cat); case \"$I\" in *gh*api*) ;; *) exit 0;; esac; if [ -f \"$R/tools/hooks/dispatch.py\" ]; then printf '%s' \"$I\" | python3 \"$R/tools/hooks/dispatch.py\" gh-api-gate || exit 2; elif printf '%s' \"$I\" | grep -qE '/merge|auto_merge|/contents/|git/refs|/merges|graphql'; then echo 'Publish gate: this session cannot reach the Project Files folder, so a gh api call that may merge or write is refused. Use a cloud session in the project, or ask the Architect.' >&2; exit 2; fi; exit 0"
           }
         ]
       },
