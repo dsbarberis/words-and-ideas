@@ -134,7 +134,7 @@ module.exports = {
     // Suffixes tab (instructor's answer on the intake form, Oct 12, 2026).
     { gloss: "-INE", cat: "suffix", keys: [["pertaining to","pertaining","relating to","related to","concerning","about","having to do with"],["like","similar to","resembling","-like","characteristic of"],["of","belonging to"]] },
     { gloss: "-ATE-adj", cat: "suffix", keys: [["possessing","possess","having","has","have","with","full of","made","-ed"],["being","be","is","state","condition"]] },
-    { gloss: "-ANT", cat: "suffix", keys: [["-ing","ing","doing","present participle","in the act of"],["person who","person","one who","someone who","agent","doer"],["that which","thing that","thing which","something that","which","what"]] },
+    { gloss: "-ANT", cat: "suffix", keys: [["-ing","ing","present participle","in the act of"],["person who","person","one who","someone who","agent","doer"],["that which","thing that","thing which","something that","which","what"]] },
     // Latin Lesson XI bases (Ayers book, p. 80) and adjective-forming suffixes
     // (pp. 79-80), added Oct 18, 2026 after the existing cards, because saved
     // marks are stored by card position (instructor's answer on the dashboard,
