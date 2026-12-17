@@ -1597,7 +1597,7 @@ module.exports = {
   "insult": {
     word: "insult",
     senses: [
-      {"defn": "to jump on someone: to offend", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option H)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "to jump on someone: to offend", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option H)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 1)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 1", "page": "57", "sense": 1}]
@@ -1605,7 +1605,7 @@ module.exports = {
   "assail": {
     word: "assail",
     senses: [
-      {"defn": "to leap at: attack", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option F)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "to leap at: attack", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option F)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 1)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 1", "page": "57", "sense": 1}]
@@ -1613,7 +1613,7 @@ module.exports = {
   "resilient": {
     word: "resilient",
     senses: [
-      {"defn": "capable of leaping back after a mishap", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option I)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "capable of leaping back after a mishap", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option I)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 1)."}
     ],
     parts: [{"gloss": "RE", "label": "re-"}, {"gloss": "SAL", "label": "SIL-"}, {"gloss": "-ANT", "label": "-ient"}],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 1", "page": "57", "sense": 1}, {"source": "book", "lesson": "Latin Lesson X, Exercise III", "page": "74"}]
@@ -1621,7 +1621,7 @@ module.exports = {
   "salacious": {
     word: "salacious",
     senses: [
-      {"defn": "fond of jumping: lecherous", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option C)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "fond of jumping: lecherous", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option C)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 1)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 1", "page": "57", "sense": 1}]
@@ -1629,7 +1629,7 @@ module.exports = {
   "salmon": {
     word: "salmon",
     senses: [
-      {"defn": "a fish that leaps", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option A)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "a fish that leaps", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option A)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 1)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 1", "page": "57", "sense": 1}]
@@ -1637,7 +1637,7 @@ module.exports = {
   "salient": {
     word: "salient",
     senses: [
-      {"defn": "striking: [a point] leaping at you", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option J)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "striking: [a point] leaping at you", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option J)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 1)."}
     ],
     parts: [{"gloss": "SAL", "label": "SAL-"}, {"gloss": "-ANT", "label": "-ient"}],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 1", "page": "57", "sense": 1}, {"source": "book", "lesson": "Latin Lesson X, Exercise III", "page": "73"}]
@@ -1645,7 +1645,7 @@ module.exports = {
   "sally": {
     word: "sally",
     senses: [
-      {"defn": "a sudden rush of troops: a rushing [forward]", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option D)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "a sudden rush of troops: a rushing [forward]", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option D)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 1)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 1", "page": "57", "sense": 1}]
@@ -1653,16 +1653,16 @@ module.exports = {
   "exultation": {
     word: "exultation",
     senses: [
-      {"defn": "the act of jumping for joy: rejoicing", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option G)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "the act of jumping for joy: rejoicing", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option G)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 1)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 1", "page": "57", "sense": 1}]
   },
-  "desultory": {"word": "desultory", "senses": [{"defn": "leaping from one topic to the next: random", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option B)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}, {"defn": "jumping from one thing to another; unmethodical", "wording": "answer key", "ref": "Instructor's manual, Latin Lesson XIII, Assignment III, pp. 75-77"}], "parts": [{"gloss": "DE", "label": "de-"}, {"gloss": "SAL", "label": "SULT-"}, {"gloss": "-ORY", "label": "-ory"}], "sources": [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 1", "page": "57", "sense": 1}, {"source": "book", "lesson": "Latin Lesson XIII, Exercise III", "page": "88"}, {"source": "answer key", "lesson": "Instructor's manual, Latin Lesson XIII, Assignment III", "page": "75-77", "sense": 2}], "origin": {"text": "Analysis (answer key): de- off, thoroughly + SULT- to leap + -ory tending to", "wording": "answer key"}},
+  "desultory": {"word": "desultory", "senses": [{"defn": "leaping from one topic to the next: random", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option B)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 1)."}, {"defn": "jumping from one thing to another; unmethodical", "wording": "answer key", "ref": "Instructor's manual, Latin Lesson XIII, Assignment III, pp. 75-77"}], "parts": [{"gloss": "DE", "label": "de-"}, {"gloss": "SAL", "label": "SULT-"}, {"gloss": "-ORY", "label": "-ory"}], "sources": [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 1", "page": "57", "sense": 1}, {"source": "book", "lesson": "Latin Lesson XIII, Exercise III", "page": "88"}, {"source": "answer key", "lesson": "Instructor's manual, Latin Lesson XIII, Assignment III", "page": "75-77", "sense": 2}], "origin": {"text": "Analysis (answer key): de- off, thoroughly + SULT- to leap + -ory tending to", "wording": "answer key"}},
   "result": {
     word: "result",
     senses: [
-      {"defn": "the consequence of leaping back", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option E)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "the consequence of leaping back", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 1, p. 57 (option E)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 1)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 1", "page": "57", "sense": 1}]
@@ -1670,7 +1670,7 @@ module.exports = {
   "posse": {
     word: "posse",
     senses: [
-      {"defn": "a small force with legal authority", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "a small force with legal authority", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 3)."}
     ],
     parts: [],
     origin: {"text": "Etymological meaning: power", "wording": "workbook"},
@@ -1679,7 +1679,7 @@ module.exports = {
   "diffident": {
     word: "diffident",
     senses: [
-      {"defn": "timid; shy", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "timid; shy", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 3)."}
     ],
     parts: [{"gloss": "DIS", "label": "dif-"}, {"gloss": "FID", "label": "FID-"}, {"gloss": "-ANT", "label": "-ent"}],
     origin: {"text": "Etymological meaning: lacking faith", "wording": "workbook"},
@@ -1688,7 +1688,7 @@ module.exports = {
   "incubate": {
     word: "incubate",
     senses: [
-      {"defn": "to sit on eggs in order to hatch them", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "to sit on eggs in order to hatch them", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 3)."}
     ],
     parts: [{"gloss": "IN-into", "label": "in-"}, {"gloss": "CUMB", "label": "CUB-"}, {"gloss": "-ATE", "label": "-ate"}],
     origin: {"text": "Etymological meaning: to lie on", "wording": "workbook"},
@@ -1697,7 +1697,7 @@ module.exports = {
   "siege": {
     word: "siege",
     senses: [
-      {"defn": "blockade", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "blockade", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 3)."}
     ],
     parts: [],
     origin: {"text": "Etymological meaning: a sitting (by the enemy)", "wording": "workbook"},
@@ -1706,7 +1706,7 @@ module.exports = {
   "somersault": {
     word: "somersault",
     senses: [
-      {"defn": "acrobatic movement in which the body makes a full revolution", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "acrobatic movement in which the body makes a full revolution", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 3)."}
     ],
     parts: [],
     origin: {"text": "Etymological meaning: a leaping over", "wording": "workbook"},
@@ -1715,7 +1715,7 @@ module.exports = {
   "séance": {
     word: "séance",
     senses: [
-      {"defn": "a meeting of spiritualists", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "a meeting of spiritualists", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 3)."}
     ],
     parts: [],
     origin: {"text": "Etymological meaning: a sitting", "wording": "workbook"},
@@ -1724,7 +1724,7 @@ module.exports = {
   "cubicle": {
     word: "cubicle",
     senses: [
-      {"defn": "carrel", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "carrel", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 3)."}
     ],
     parts: [],
     origin: {"text": "Etymological meaning: sleeping compartment", "wording": "workbook"},
@@ -1733,7 +1733,7 @@ module.exports = {
   "terra incognita": {
     word: "terra incognita",
     senses: [
-      {"defn": "exploration of a new field of knowledge", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "exploration of a new field of knowledge", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 3)."}
     ],
     parts: [],
     origin: {"text": "Etymological meaning: unknown land", "wording": "workbook"},
@@ -1742,7 +1742,7 @@ module.exports = {
   "possess": {
     word: "possess",
     senses: [
-      {"defn": "to own; to control", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "to own; to control", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 3)."}
     ],
     parts: [],
     origin: {"text": "Etymological meaning: to sit in power", "wording": "workbook"},
@@ -1751,7 +1751,7 @@ module.exports = {
   "Fido": {
     word: "Fido",
     senses: [
-      {"defn": "canine appellation", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "canine appellation", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 3)."}
     ],
     parts: [],
     origin: {"text": "Etymological meaning: faithful", "wording": "workbook"},
@@ -1760,7 +1760,7 @@ module.exports = {
   "terra cotta": {
     word: "terra cotta",
     senses: [
-      {"defn": "fired clay used for roofing tiles, pottery, etc.", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "fired clay used for roofing tiles, pottery, etc.", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 3)."}
     ],
     parts: [],
     origin: {"text": "Etymological meaning: baked earth", "wording": "workbook"},
@@ -1769,7 +1769,7 @@ module.exports = {
   "sauté": {
     word: "sauté",
     senses: [
-      {"defn": "to cook in a small amount of fat", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "to cook in a small amount of fat", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 3)."}
     ],
     parts: [],
     origin: {"text": "Etymological meaning: to leap", "wording": "workbook"},
@@ -1778,7 +1778,7 @@ module.exports = {
   "fiancé": {
     word: "fiancé",
     senses: [
-      {"defn": "man engaged to be married", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "man engaged to be married", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 3)."}
     ],
     parts: [],
     origin: {"text": "Etymological meaning: one promised", "wording": "workbook"},
@@ -1787,7 +1787,7 @@ module.exports = {
   "inter": {
     word: "inter",
     senses: [
-      {"defn": "to bury a dead body", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "to bury a dead body", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 3)."}
     ],
     parts: [],
     origin: {"text": "Etymological meaning: to put in the earth", "wording": "workbook"},
@@ -1796,7 +1796,7 @@ module.exports = {
   "exordium": {
     word: "exordium",
     senses: [
-      {"defn": "introduction to a discourse", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "introduction to a discourse", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 3, p. 58", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 3)."}
     ],
     parts: [],
     origin: {"text": "Etymological meaning: a beginning", "wording": "workbook"},
@@ -1805,7 +1805,7 @@ module.exports = {
   "succumb": {
     word: "succumb",
     senses: [
-      {"defn": "to yield to a superior force", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option D)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "to yield to a superior force", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option D)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 4)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 4", "page": "59", "sense": 1}]
@@ -1813,7 +1813,7 @@ module.exports = {
   "covey": {
     word: "covey",
     senses: [
-      {"defn": "small group of game birds", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option C)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "small group of game birds", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option C)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 4)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 4", "page": "59", "sense": 1}]
@@ -1821,7 +1821,7 @@ module.exports = {
   "concubine": {
     word: "concubine",
     senses: [
-      {"defn": "in some polygamous societies, a second wife", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option M)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "in some polygamous societies, a second wife", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option M)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 4)."}
     ],
     parts: [{"gloss": "CON", "label": "con-"}, {"gloss": "CUMB", "label": "CUB-"}, {"gloss": "-INE", "label": "-ine"}],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 4", "page": "59", "sense": 1}, {"source": "book", "lesson": "Latin Lesson X, Exercise III", "page": "73"}]
@@ -1829,7 +1829,7 @@ module.exports = {
   "defiant": {
     word: "defiant",
     senses: [
-      {"defn": "rebellious", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option F)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "rebellious", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option F)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 4)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 4", "page": "59", "sense": 1}]
@@ -1837,7 +1837,7 @@ module.exports = {
   "fiduciary": {
     word: "fiduciary",
     senses: [
-      {"defn": "person to whom property is entrusted for another’s benefit", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option H)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "person to whom property is entrusted for another’s benefit", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option H)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 4)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 4", "page": "59", "sense": 1}]
@@ -1845,7 +1845,7 @@ module.exports = {
   "affiance": {
     word: "affiance",
     senses: [
-      {"defn": "to pledge in marriage", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option G)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "to pledge in marriage", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option G)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 4)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 4", "page": "59", "sense": 1}]
@@ -1853,7 +1853,7 @@ module.exports = {
   "adhesive": {
     word: "adhesive",
     senses: [
-      {"defn": "glue, for example", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option N)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "glue, for example", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option N)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 4)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 4", "page": "59", "sense": 1}]
@@ -1861,7 +1861,7 @@ module.exports = {
   "hesitant": {
     word: "hesitant",
     senses: [
-      {"defn": "slow to act", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option J)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "slow to act", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option J)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 4)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 4", "page": "59", "sense": 1}]
@@ -1869,7 +1869,7 @@ module.exports = {
   "coordinate": {
     word: "coordinate",
     senses: [
-      {"defn": "to place in harmonious relation", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option Q)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "to place in harmonious relation", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option Q)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 4)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 4", "page": "59", "sense": 1}]
@@ -1877,7 +1877,7 @@ module.exports = {
   "extraordinary": {
     word: "extraordinary",
     senses: [
-      {"defn": "remarkable", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option I)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "remarkable", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option I)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 4)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 4", "page": "59", "sense": 1}]
@@ -1885,7 +1885,7 @@ module.exports = {
   "impotent": {
     word: "impotent",
     senses: [
-      {"defn": "powerless", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option L)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "powerless", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option L)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 4)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 4", "page": "59", "sense": 1}]
@@ -1893,7 +1893,7 @@ module.exports = {
   "session": {
     word: "session",
     senses: [
-      {"defn": "meeting during which a particular activity takes place", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option E)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "meeting during which a particular activity takes place", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option E)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 4)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 4", "page": "59", "sense": 1}]
@@ -1901,7 +1901,7 @@ module.exports = {
   "subsidy": {
     word: "subsidy",
     senses: [
-      {"defn": "a grant of money", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option K)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "a grant of money", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option K)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 4)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 4", "page": "59", "sense": 1}]
@@ -1909,7 +1909,7 @@ module.exports = {
   "supersede": {
     word: "supersede",
     senses: [
-      {"defn": "to supplant", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option O)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "to supplant", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option O)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 4)."}
     ],
     parts: [{"gloss": "SUPER", "label": "super-"}, {"gloss": "SED", "label": "SED-"}],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 4", "page": "59", "sense": 1}, {"source": "book", "lesson": "Latin Lesson X, Exercise III", "page": "73"}]
@@ -1917,7 +1917,7 @@ module.exports = {
   "Terre Haute": {
     word: "Terre Haute",
     senses: [
-      {"defn": "city in Indiana located on high ground", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option A)", "note": "Matched to the word by Claude; no answer key was supplied (unchecked)."}
+      {"defn": "city in Indiana located on high ground", "wording": "workbook", "ref": "Part I, Lesson X, Exercise 4, p. 59 (option A)", "note": "Matched to the word by Claude; confirmed by the workbook answer key (Dettmer and Lindgren, Lesson X, Exercise 4)."}
     ],
     parts: [],
     sources: [{"source": "workbook", "lesson": "Part I, Lesson X, Exercise 4", "page": "59", "sense": 1}]
